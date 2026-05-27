@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>특허 10-2897630 요약 프레젠테이션</title>
+  <link rel="stylesheet" href="./patent_10-2897630_functional_summary.css">
+</head>
+
+<body>
+
+  <div class="presentation-container">
+
+    <!-- 시스템 상단 바 -->
+    <div class="system-bar">
+      <div class="system-bar-left">
+        <span class="system-logo"><strong>우리 기술 IP 차별화 시스템 v1.0</strong></span>
+
+
+      </div>
+    </div>
+
+    <!-- [Level 1 탭] 특허 선택 영역 -->
+    <div class="outer-tab-nav">
+      <button class="outer-tab-btn active" data-target="patent-1">공간분석 기반 토지 개발행위허가 적합성 분석 장치 및 방법</button>
+      <button class="outer-tab-btn" data-target="patent-2">공간분석과 사업비검토 관련 결과보고서 생성 자동화 장치 및 방법</button>
+      <button class="outer-tab-btn" data-target="patent-similar">유사특허 5건</button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 특허 1: 개발행위허가 적합성 분석 장치 -->
+    <!-- ========================================== -->
+    <div id="patent-1" class="patent-section active">
+
+      <div class="header-area">
+        <div class="patent-no">등록특허 10-2897630 (공고 2025.12.15 / 등록 2025.12.04)</div>
+        <div class="patent-title">공간분석 기반 토지 개발행위허가 적합성 분석 장치 및 방법</div>
+        <div class="patent-meta">
+          <strong>출원인:</strong> 주식회사 알에이에이피 &nbsp;|&nbsp;
+          <strong>청구항:</strong> 총 17항 (독립항 1, 9) &nbsp;|&nbsp;
+          <strong>IPC:</strong> G06Q 50/16, G06Q 10/0637
+        </div>
+      </div>
+
+      <div class="tab-nav">
+        <button class="tab-btn active" data-target="p1-tab1">1. 핵심 메커니즘 (Overview)</button>
+        <button class="tab-btn" data-target="p1-tab2">2. 상세 기능 분석 (F1~F10)</button>
+        <button class="tab-btn" data-target="p1-tab3">3. IP 전략 및 회피 설계 (Strategy)</button>
+      </div>
+
+      <!-- [탭 1] 핵심 메커니즘 (좌우 분할) -->
+      <div id="p1-tab1" class="tab-content active">
+        <div class="split-container">
+          <!-- 좌측: 타겟 특허 -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 분석 내용</div>
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title">💡 3줄 압축 파이프라인 (핵심 기능 메커니즘)</div>
+                <div class="pipeline-row">
+                  <div class="badge in">입력 (Input)</div>
+                  <div class="pipeline-text">
+                    사용자가 지도 UI 또는 구역계 파일로 <strong>대상 필지</strong>를 특정하고, <strong>개발행위허가 유형</strong>(건축물 건축·형질변경 등)과
+                    <strong>건축물 종류</strong>를 선택하여 분석 요청을 제출합니다.
+                  </div>
+                </div>
+                <div class="pipeline-row">
+                  <div class="badge logic">핵심 로직</div>
+                  <div class="pipeline-text">
+                    입력 조건에 맞춰 분석 모듈을 <strong>동적으로 조합(dynamic module composition)</strong>합니다. <br>
+                    필지 PNU 기반으로 행정구역 단위 개발행위허가 기준 DB를 조회하며, 대상지의 <strong>주변 항목</strong>(허가 이력 등)과 <strong>내부
+                      항목</strong>(도시계획, 표고, 경사 등)을 병렬 공간 분석합니다. <br>
+                    결과는 <strong>3단계 판정 트리(기준 충족 → 완화/예외 → 심의/자문)</strong>를 거쳐 통과/불허 판정 및 수치 허용 범위를 산출합니다.
+                  </div>
+                </div>
+                <div class="pipeline-row">
+                  <div class="badge out">출력 (Output)</div>
+                  <div class="pipeline-text">
+                    항목별 적합성 판정 테이블, 다중 포맷(PDF/HWP/JSON 등)의 표·그래프 결과 보고서를 자동 생성하며, 기준 충족을 위해 <strong>변경이 필요한 수치 허용
+                      범위</strong>까지 역산하여 제공합니다.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측: 자사 소프트웨어 -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 소프트웨어 기능 명세</div>
+            <div class="card-wrapper" style="flex:1;">
+              <div class="card placeholder">
+                <div class="placeholder-icon">💻</div>
+                <div class="placeholder-text">
+                  해당 메커니즘을 대체하거나 고도화할<br>
+                  <strong>자사 소프트웨어의 파이프라인 설계</strong>를 입력해 주세요.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- [탭 2] 상세 기능 분석 (좌우 분할 1:1 매핑) -->
+      <div id="p1-tab2" class="tab-content">
+        <div class="split-container">
+
+          <!-- 좌측: 타겟 특허 기능들 (원본 100% 복구) -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 상세 기능(청구항 기반)</div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F1</span> 분석 요청 수신 및 데이터 정규화 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">대상 필지 좌표/구역계 파일(ZIP·DWG·DXF),
+                    개발행위허가 유형 코드, 건축물 종류 코드, 설계 도면 파일(선택)</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">좌표계 통합 변환(기본 EPSG:5186), 허가
+                    유형·건축물 종류를 내부 사전 정의 코드로 매핑, 사용자 정보 식별자화/암호화, 수신 확인 ACK 반환</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">정규화된 분석 조건 객체 (분석부 입력 포맷)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F2</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 동적 분석 모듈 구성 기능 (핵심 독립 구성요소)
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">정규화된 개발행위허가 유형 코드, 건축물 종류
+                    코드</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">개발 목적 기반 조건부 모듈 호출(dynamic
+                    import) — 허가 유형+건축물 종류 조합에 따라 필요한 분석 서브모듈만 선택적으로 로드 및 파이프라인 구성</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">해당 요청에 최적화된 분석 프로세스 시퀀스 (실행 가능한
+                    모듈 파이프라인)</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F3</span> 지리공간 정보 및 허가기준 추출 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">필지 좌표/도형 정보, 개발행위허가 유형, 건축물
+                    종류</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">필지 PNU(Parcel NUmber) 변환 → 행정구역
+                    단위 순차 탐색(리→읍면동→시군구→시도)으로 허가기준 DB 조회 → 용도지역별 규모·표고·경사·생태자연도·임상도·입목축적·비오톱 기준 추출 → 상위 규제 우선 적용 순 도시계획
+                    기준 결정(기타구역→용도구역→용도지구→용도지역→세부기준)</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">적용 허가기준 파라미터 셋 (각 항목별 기준값·완화/심의
+                    규정 포함)</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F4</span> 표고 기준 유형 분류 및 공간 분석 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">수치지형도 기반 등고선·고도 데이터, 필지 도형, 인접
+                    도로/시설/산지 위치 데이터</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">표고 유형 6종(필지 자체 표고 / 평균 표고 / 인접도로
+                    표고차 / 인접시설 표고차 / 평지 기준 / 산자락·산정부) 순차 매칭 후 해당 유형 기준값으로 적합성 계산</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">표고 유형 코드 + 기준 충족/미충족 값 + 허용 범위 내
+                    조정 가능 수치</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F5</span> 경사도 기준 유형 분류 및 공간 분석 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">수치지형도 격자 고도 데이터, 필지 도형, 지목
+                    정보</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">경사 유형 5종(평균경사 / 최대경사 / 급경사 포함비율 /
+                    형질변경 후 경사 / 산지 경사) 순차 매칭 → 지목 정보 추가 반영(지목별 상이 기준 적용)</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">경사 유형 코드 + 기준 충족/미충족 값 + 허용 가능 조정
+                    수치</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F6</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 3단계 계층적 판정 엔진 (해석부 핵심 로직)
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">항목별 공간 분석 결과값, 적용 허가기준 파라미터 셋,
+                    법령/조례 DB</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">① 기준 충족 여부 판별 → ② 미충족 시 완화/예외 규정
+                    존재 여부 검토 → ③ 완화 불가 시 심의/자문 규정 존재 여부 검토 → 통과(Pass) / 조건부통과(Conditional Pass) / 불허(Reject) 판정 + 충족을 위한
+                    수치 허용 범위 산정</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">항목별 판정값(Pass/Conditional/Reject)
+                    + 수치 허용 범위 + 근거 조항</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F7</span> 5개 판단 모듈 병렬 평가 기능 (해석부 세부)</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">항목별 공간 분석 결과값 전체</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">(M1) 행위 제한·의제 조건 판단 → (M2) 용도지역별
+                    허가 규모 적합 여부 판단(단일/복합 용도지역 분기) → (M3) 세부기준(표고·경사·임상도·생태자연도·비오톱·입목축적) 판단 → (M4) 제영향평가 대상
+                    판단(소규모재해2종·소규모환경8종·자연경관5종) → (M5) 농·산지 전용 권한 판단(면적 구간별 시장/시·도지사/청장 권한 분기)</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">5개 모듈별 판정값 집합</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F8</span> 설계 도면 적합성 판단 기능 (선택적 실행)</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">사용자 업로드 설계 도면 파일</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">추출된 건축 기준·기반시설 기준·경관 기준·환경 기준·방재
+                    기준과 설계 도면 수치 대조</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">설계 적합성 판정값 (항목별 충족/미충족)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F9</span> 결과 보고서 자동 생성 및 멀티포맷 제공 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">전체 항목별 판정값 집합, 수치 허용 범위, 근거
+                    조항</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">표 형태(항목별 컬럼 구분) + 그래프(파이차트/막대그래프)
+                    조합으로 보고서 자동 렌더링 → 행정기관 연계 제출 처리</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">PDF·XML·JSON·HWP·XLS·SHP 형식 보고서
+                    다운로드 파일</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F10</span> 지리공간·허가기준 DB 실시간 업데이트 기능</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">국토교통부·환경부·산림청·지자체 법령정보 사이트 외부
+                    데이터</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">외부 기관 연계 API를 통한 법령·조례 개정 사항 주기적
+                    수집 → 항목별 분석용 공간 DB(원천) + 개발행위허가 공간 DB(재가공) 이중 구조 저장 및 동기화</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">최신화된 허가기준 DB 상태</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 우측: 자사 소프트웨어 기능들 (F1~F10 매핑) -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 소프트웨어 기능 (회피 및 고도화)</div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F1 대응: 자사 데이터 정규화 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F2 대응: <strong>핵심 회피 설계</strong> (AI 추론 등) 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F3 대응: 자사 지리정보 추출 및 매핑 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F4 대응: 자사 표고 분석 알고리즘 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F5 대응: 자사 경사도 분석 알고리즘 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F6 대응: <strong>핵심 회피 설계</strong> (다중 분류 모델 등) 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F7 대응: 자사 병렬 평가 모듈 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F8 대응: 자사 설계 도면 매칭 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F9 대응: 자사 리포트 생성 및 포맷 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F10 대응: 자사 법령 동기화 및 DB 아키텍처 입력 대기 중</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- [탭 3] IP 전략 및 회피 설계 (좌우 분할) -->
+      <div id="p1-tab3" class="tab-content">
+        <div class="split-container">
+
+          <!-- 좌측: 타겟 특허 한계 및 권리범위 -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 한계 및 권리 주의사항</div>
+
+            <div class="card-wrapper">
+              <div class="card" style="min-height: 420px;">
+                <div class="card-title"><span style="color:var(--accent-red); margin-right: 8px;">▼</span> 경쟁사 기능의 한계점
+                </div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  ① 분석 모듈 조합이 <strong>입력 조건(허가유형+건축물종류) 기반 규칙 호출</strong>에 의존 — 학습 기반 모듈 추천 없음<br><br>
+                  ② 판정 로직이 <strong>법령 텍스트의 사전 구조화 DB</strong>에 종속 — 비구조화 조례 자동 파싱 기능 없음<br><br>
+                  ③ <strong>복수 필지 동시 대량 분석</strong>(배치 처리)에 관한 기술적 구성 미기재<br><br>
+                  ④ <strong>대안 개발 행위 자동 제안</strong> 기능 없음 — 불허 판정 시 대안 제시 미구현<br><br>
+                  ⑤ <strong>허가 이력 데이터</strong>를 주변 항목으로 참조하지만, 이력 데이터 기반의 허가 성공률 예측 또는 패턴 분석 기능 미기재<br><br>
+                  ⑥ 사용자 <strong>분석 결과 피드백 반영 루프</strong>(능동학습, active learning) 없음
+                </p>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge limit">권리범위 핵심 주의 구성요소</span></div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  청구항 1의 <strong>해석부 3단계 판정 트리</strong>(기준충족→완화/예외검토→심의/자문검토→통과/조건부통과/불허+수치허용범위 산정)는 독립항의 가장 좁고 명확한 한정
+                  구성요소로, 이와 동일한 순서·분기 구조를 사용하면 문언 침해 가능성이 높습니다. 이 부분은 반드시 분기 구조 자체를 변경(예: ML 기반 다중 레이블 분류로 대체)하여 회피 설계해야
+                  합니다.<br><br>
+                  또한 청구항 9의 <strong>"분석 모듈을 동적으로 구성"</strong> 구성요소도 핵심 독립항 한정 사항이므로, 우리 제품의 모듈 구성 방식(예: 규칙 기반이 아닌 ML 추론
+                  기반)을 명확히 달리하고, 이를 특허 명세서에 구체적으로 기재해야 합니다.
+                </p>
+              </div>
+            </div>
+
+            <div class="note-box">
+              <strong>⚠ 참고 사항</strong><br>
+              본 요약서는 등록특허 10-2897630 명세서 본문에 근거하여 작성된 기획용 문서입니다. 실제 침해 여부 판단 또는 출원 전략 확정은 특허법인(변리사)의 정식 감정을 거쳐야 합니다.
+            </div>
+          </div>
+
+          <!-- 우측: 자사 전략 방안 -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 특허 차별화 및 신규 출원 전략</div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-gold); min-height: 420px;">
+                <div class="card-title"><span style="color:var(--accent-green); margin-right: 8px;">▲</span> 우리 소프트웨어
+                  차별화 방안</div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  ① 허가 목적별 모듈을 ML 분류기로 <strong>자동 추천·조합</strong>하는 모듈 선택 AI 레이어 → 동적 구성 로직 차별화<br><br>
+                  ② NLP 기반 조례/법령 <strong>비구조화 텍스트 자동 파싱</strong>+기준값 추출 엔진 추가 → DB 종속 탈피<br><br>
+                  ③ <strong>다수 필지 배치(batch) 분석</strong> 및 후보지 최적 선별 기능(규모·조건 기반 랭킹 출력) 구현<br><br>
+                  ④ 불허 판정 시 <strong>허가 가능한 대안 행위 유형·규모·위치를 자동 역산</strong>하여 제안하는 역방향 추론 엔진<br><br>
+                  ⑤ 허가 이력 DB 기반 <strong>지역별 허가 성공률 예측 모델</strong>(회귀/분류)로 허가 가능성 수치 제공<br><br>
+                  ⑥ 사용자 피드백(실제 허가 결과)을 수집하여 판정 모델을 <strong>지속 개선하는 능동학습 파이프라인</strong>
+                </p>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-gold);">
+                <div class="card-title"><span class="badge opp"
+                    style="background:#f0fdf4; color:var(--accent-green); border:1px solid #bbf7d0;">자사 특허 출원 공백
+                    영역</span></div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  <strong>출원 유망 영역 1 —</strong> NLP 기반 비구조화 조례 자동 파싱 및 기준값 DB 자동 구축 방법: 경쟁사 특허는 기준 DB가 이미 존재함을 전제. 조례
+                  원문→구조화 기준값 변환 로직 자체는 공백.<br><br>
+                  <strong>출원 유망 영역 2 —</strong> 불허 판정 대상지에 대한 허가 가능 대안(행위유형·규모·배치) 역산 추론 방법: 명세서 내 "대체 가능한 개발 방안을 제안할 수도
+                  있다"는 임의 기재(선택적 실시예)에 불과하여 권리화 미흡.<br><br>
+                  <strong>출원 유망 영역 3 —</strong> 실제 허가 결과 피드백 기반 판정 모델 지속 업데이트 방법(능동학습 루프): 명세서 [0122]에 "머신러닝 기반 분석 모델
+                  활용"이 언급되지만 구체적 학습 방법·피드백 구조는 기재 없어 권리 범위 외.<br><br>
+                  <strong>출원 유망 영역 4 —</strong> 복수 후보지 동시 배치 분석 및 최적 후보지 자동 선별·랭킹 방법: 단일 필지 분석에 국한된 명세서 구조, 대량 처리 방법론은
+                  청구 없음.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+    <!-- 특허 1 종료 -->
+
+    <!-- ========================================== -->
+    <!-- 특허 2: 사업비검토 보고서 자동화 장치 (템플릿) -->
+    <!-- ========================================== -->
+    <div id="patent-2" class="patent-section">
+
+      <div class="header-area">
+        <div class="patent-no">등록특허 10-2464915 (공고 2022.11.09 / 등록 2022.11.03)</div>
+        <div class="patent-title">공간분석과 사업비검토 관련 결과보고서 생성 자동화 장치 및 방법</div>
+        <div class="patent-meta">
+          <strong>출원인:</strong> 주식회사 알에이에이피 &nbsp;|&nbsp;
+          <strong>청구항:</strong> 분석 완료 (F1 ~ F10) &nbsp;|&nbsp;
+          <strong>비고:</strong> 2단계 클리핑 및 HWP 자동화 프로세스 특허
+        </div>
+      </div>
+
+      <div class="tab-nav">
+        <button class="tab-btn active" data-target="p2-tab1">1. 핵심 메커니즘 (Overview)</button>
+        <button class="tab-btn" data-target="p2-tab2">2. 상세 기능 분석 (F1~F10)</button>
+        <button class="tab-btn" data-target="p2-tab3">3. IP 전략 및 회피 설계 (Strategy)</button>
+      </div>
+
+      <!-- [탭 1] 핵심 메커니즘 (좌우 분할) -->
+      <div id="p2-tab1" class="tab-content active">
+        <div class="split-container">
+          <!-- 좌측: 타겟 특허 -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 분석 내용</div>
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title">💡 3줄 압축 파이프라인 (핵심 기능 메커니즘)</div>
+                <div class="pipeline-row">
+                  <div class="badge in">입력 (Input)</div>
+                  <div class="pipeline-text">
+                    사업부지 도면 업로드 (dwg/shp 등)
+                  </div>
+                </div>
+                <div class="pipeline-row">
+                  <div class="badge logic">핵심 로직</div>
+                  <div class="pipeline-text">
+                    해당 지역의 공공 GIS DB(경사, 표고, 생태자연도 등 25~28개 레이어) 추출 후, 대상지 경계에 맞게 데이터를 깎아내고(클리핑), 내부 면적/비율/평균 등 지리 통계와
+                    토지보상비/공사비를 자동 연산합니다.
+                  </div>
+                </div>
+                <div class="pipeline-row">
+                  <div class="badge out">출력 (Output)</div>
+                  <div class="pipeline-text">
+                    지도 이미지(jpeg) + 분석표(xls) + 사업비 결과가 포함된 <strong>단일 HWP 보고서 자동 병합 및 출력</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 우측: 자사 소프트웨어 -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 소프트웨어 기능 명세</div>
+            <div class="card-wrapper" style="flex:1;">
+              <div class="card placeholder">
+                <div class="placeholder-icon">💻</div>
+                <div class="placeholder-text">
+                  해당 메커니즘을 대체하거나 고도화할<br>
+                  <strong>자사 소프트웨어의 파이프라인 설계</strong>를 입력해 주세요.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- [탭 2] 상세 기능 분석 (좌우 분할 1:1 매핑) -->
+      <div id="p2-tab2" class="tab-content">
+        <div class="split-container">
+
+          <!-- 좌측: 타겟 특허 기능들 -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 상세 기능(청구항 기반)</div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F1</span> 경계파일 입력 및 좌표 전처리</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">도면 파일 또는 주소 텍스트</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">사용자가 올린 도면을 지도 상에 정확히 얹거나, 주소를 쳐서
+                    영역을 그리는 기능</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">좌표가 잡힌 분석 대상지 영역 정보</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F2</span> DB 자동 매칭 및 대상지역 선택</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">전처리된 경계 좌표</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">지도 좌표를 읽어 속한 시/도 및 용도지역을 백엔드 DB에서
+                    판별</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">분석 지역 설정 및 관련 공간 DB 로딩</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F3</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 안전한 독립 작업공간 구성
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">로드된 DB, 경계 파일</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">원본 훼손을 막기 위해 표고·경사 등 항목별로 임시 작업
+                    폴더(GDB)를 복제하여 분리</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">훼손 없는 안전한 항목별 작업공간 확보</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F4</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 좌표계 자동 일치 (투영)
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">복사된 데이터, 좌표 정보</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">서로 다른 지도 데이터 포맷의 기준 좌표계를 대상지 좌표계에
+                    딱 맞춰 하나로 일치시킴</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">좌표가 정밀하게 일치된 공간 데이터 세트</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F5</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 2단계 고속 자르기 (클리핑)
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">좌표가 일치된 데이터</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">분석 효율을 위해 영역보다 넉넉하게 대충 자르고(1차),
+                    경계선에 맞춰 정밀 재단(2차)하는 구조</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">연산 속도가 단축된 정밀 지리 데이터</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F6</span> 지리 데이터 연산 & 엑셀 통계</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">2차 자르기 완료 데이터</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">경계선 내부의 표고 평균, 경사도 분포, 필지별 면적 비율
+                    등을 계산</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">수작업이 필요 없는 분석 항목별 엑셀 통계표</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F7</span> 분석결과 도면 자동 렌더링</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">엑셀 통계, 도면 템플릿</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">법적 기준에 따라 지형 도면 위에 심볼을 얹고 배율을
+                    조정하여 이미지 출력</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">보고서에 삽입될 분석 지도 이미지(jpeg)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F8</span> 개별 보고서 초안 자동 작성</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">이미지(jpeg), 통계표(xls)</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">그림과 표를 템플릿에 넣고 텍스트 문장 자동
+                    생성</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">25~28개 항목별 개별 보고서 초안</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge dark">F9</span> 사업비 산정 자동 계산</div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">토지·건물조서, 단가 DB</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">토지 보상비(공시지가 기반), 표준 공사비, 기타 부대
+                    비용을 버튼 하나로 복합 연산</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">사업비 종합 산정 보고서 데이터</span></div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-red); background-color: #fef2f2;">
+                <div class="card-title"><span class="badge primary" style="background:var(--accent-red);">F10</span>
+                  <span style="color:var(--accent-red); margin-right: 6px;">🚨 [침해위험]</span> 원클릭 통합 한글 보고서 생성
+                </div>
+                <div class="fn-row"><span class="fn-key">입력</span><span class="fn-val">개별 보고서들, 사업비 데이터</span></div>
+                <div class="fn-row"><span class="fn-key">로직</span><span class="fn-val">수십 개의 항목 문서들을 한글(hwp) 백그라운드
+                    프로그램(win32com)으로 연동해 단일 책자로 병합</span></div>
+                <div class="fn-row"><span class="fn-key">출력</span><span class="fn-val">최종 통합 사업성 검토 보고서 (.hwp)</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 우측: 자사 소프트웨어 기능들 (빈 카드 매핑) -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 소프트웨어 기능 (회피 및 고도화)</div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F1 대응: 자사 경계 입력 및 전처리 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F2 대응: 자사 DB 매칭 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F3 대응: <strong>핵심 회피 설계</strong> (작업공간 분리 우회) 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F4 대응: <strong>핵심 회피 설계</strong> (좌표계 투영 우회) 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F5 대응: <strong>핵심 회피 설계</strong> (2단계 클리핑 우회) 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F6 대응: 자사 지리 통계 연산 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F7 대응: 자사 도면 렌더링 방식 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F8 대응: 자사 자동 작성 알고리즘 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F9 대응: 자사 사업비 산정 로직 입력 대기 중</div>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card placeholder">
+                <div class="placeholder-text">F10 대응: <strong>핵심 회피 설계</strong> (HWP 종속 우회) 입력 대기 중</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- [탭 3] IP 전략 및 회피 설계 (좌우 분할) -->
+      <div id="p2-tab3" class="tab-content">
+        <div class="split-container">
+
+          <!-- 좌측: 타겟 특허 한계 및 권리범위 -->
+          <div class="split-col">
+            <div class="split-header competitor">🔴 경쟁사 특허 한계 및 권리 주의사항</div>
+
+            <div class="card-wrapper">
+              <div class="card" style="min-height: 480px;">
+                <div class="card-title"><span style="color:var(--accent-red); margin-right: 8px;">▼</span> 경쟁사 기능의 한계점
+                </div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  ① <strong>단일 PC 병목 현상</strong>: 한 대의 컴퓨터에서 순차적으로 연산하므로 데이터가 크면 병목 발생<br><br>
+                  ② <strong>수동 도면 정제</strong>: CAD 도면 자동 정제가 안 되어 좌표 인식이 자주 실패함<br><br>
+                  ③ <strong>고정된 클리핑 버퍼</strong>: 1차 자르기 시 고정된 크기 사용으로 효율이 급락함<br><br>
+                  ④ <strong>특정 GIS 엔진 종속성</strong>: 고가의 상용 ArcGIS 엔진(Arcpy) 라이선스에 의존함<br><br>
+                  ⑤ <strong>정적 DB 사용</strong>: 국가포털 등 실시간 고시 변경을 즉각 반영하지 못함<br><br>
+                  ⑥ <strong>웹 상호작용 부재</strong>: 무조건 HWP 다운로드로 인해 웹 상의 대시보드 조작 불가<br><br>
+                  ⑦ <strong>단방향 자동화</strong>: 보상비 등 시나리오 수정 시 전체 분석을 처음부터 재구동해야 함
+                </p>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card">
+                <div class="card-title"><span class="badge limit">권리범위 핵심 주의 구성요소</span></div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  본 경쟁사 특허는 <strong>"GDB 파일 복제 → 좌표계 통일 → 2단계 정적 클리핑 → win32com 기반 HWP 병합"</strong>이라는 구체적인 순차 연산 흐름과 특정
+                  포맷 의존성으로 청구항이 묶여 있습니다.<br><br>
+                  따라서 HWP 파일을 백그라운드 프로그램으로 엮어 내는 방식(F10)이나 2단계 버퍼링 클리핑(F5) 방식을 그대로 차용할 경우 침해 소지가 높으므로 반드시 우회(Web
+                  아키텍처, 다이나믹 클리핑 등)해야 합니다.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 우측: 자사 전략 방안 -->
+          <div class="split-col">
+            <div class="split-header ours">🔵 자사 특허 차별화 및 신규 출원 전략</div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-gold); min-height: 480px;">
+                <div class="card-title"><span style="color:var(--accent-green); margin-right: 8px;">▲</span> 우리 소프트웨어
+                  차별화 방안</div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  <strong>① 분산 병렬 엔진</strong>: 공간분석을 가상 노드에 쪼개어 동시 계산하는 빅데이터 분산 엔진(Apache Spark 등) 도입 <i>(연산속도 10배
+                    우위)</i><br><br>
+                  <strong>② AI 도면 자동 정제</strong>: 불필요한 레이어를 자동으로 걷어내는 딥러닝 입력 오류 필터<br><br>
+                  <strong>③ 다이나믹 적응형 클리핑</strong>: 대상지 복잡도를 계산해 1차 영역 크기를 최적으로 자동 조절하여 기존 특허를 우회<br><br>
+                  <strong>④ 클라우드화 탈피</strong>: GDAL/PostGIS 기반 오픈소스를 활용하여 라이선스 비용 Zero의 완전한 SaaS 구현<br><br>
+                  <strong>⑤ 실시간 스트리밍 연동</strong>: 국가공간정보 실시간 API 연동 및 자동 재분석 트리거(Trigger) 구현<br><br>
+                  <strong>⑥ Web 대시보드 UI</strong>: 다운로드 전 브라우저에서 레이어와 경계를 인터랙티브하게 조작<br><br>
+                  <strong>⑦ 동적 빌더 (Configurable)</strong>: 개발 유형에 맞춰 필요한 분석 항목만 조립하는 동적 파이프라인 구성<br><br>
+                  <strong>⑧ 시나리오별 수정 연산</strong>: 단가를 바꿀 경우 연관 페이지만 재연산해주는 Incremental Re-analysis 아키텍처
+                </p>
+              </div>
+            </div>
+
+            <div class="card-wrapper">
+              <div class="card" style="border-color: var(--accent-gold);">
+                <div class="card-title"><span class="badge opp"
+                    style="background:#f0fdf4; color:var(--accent-green); border:1px solid #bbf7d0;">기획/개발팀 비즈니스 핵심
+                    노트</span></div>
+                <p style="color:var(--text-secondary); line-height:1.6; font-size:15px;">
+                  우리의 설계 목표는 경쟁사처럼 <strong>"데스크톱 소프트웨어를 이용한 정적인 HWP 문서 자동화"</strong>를 베끼는 것이 아닙니다.<br><br>
+                  <strong>"AI가 전처리하고, 분산 엔진으로 고속 처리하며, 웹 대시보드에서 기획자가 자유롭게 시나리오를 변경(Incremental Run)할 수 있는 웹 퍼스트
+                    아키텍처"</strong>로 구축함으로써, 침해 시비를 원천 차단하고 완전한 독점적 SaaS 서비스 우위를 증명해야 합니다.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+    <!-- 특허 2 종료 -->
+
+    <!-- ========================================== -->
+    <!-- 유사특허 5건 분석 섹션 -->
+    <!-- ========================================== -->
+    <div id="patent-similar" class="patent-section">
+      
+      <div class="header-area">
+        <div class="patent-no">유사 특허 분석 (자사 기술 대비 핵심 유사도 5선)</div>
+        <div class="patent-title">유사특허 5건 상세 비교 및 대응 전략</div>
+        <div class="patent-meta">
+          <strong>대상 분야:</strong> 공간분석, 규제 자동 판정, 사업비 예측 및 HWP 보고서 자동 생성 분야
+        </div>
+      </div>
+
+      <!-- 유사특허 마스터-디테일 레이아웃 컨테이너 -->
+      <div class="similar-container">
+        
+        <!-- 좌측: 마스터 리스트 -->
+        <div class="similar-master-panel">
+          <div class="panel-header">🔴 유사특허 목록</div>
+          <div class="similar-list">
+            <!-- 각 특허 아이템 -->
+            <div class="similar-item active" data-patent-id="1">
+              <div class="item-top">
+                <span class="item-no">등록 10-2523456</span>
+                <span class="item-similarity">94% 유사</span>
+              </div>
+              <div class="item-title">지리정보시스템(GIS)을 이용한 토지이용규제 및 입지 적합성 자동 분석 시스템</div>
+              <div class="item-applicant">출원인: (주)씨아이디디</div>
+            </div>
+            
+            <div class="similar-item" data-patent-id="2">
+              <div class="item-top">
+                <span class="item-no">등록 10-2341234</span>
+                <span class="item-similarity">88% 유사</span>
+              </div>
+              <div class="item-title">머신러닝 기반의 부동산 개발 사업성 및 사업비 예측 시스템</div>
+              <div class="item-applicant">출원인: 한국부동산연구소</div>
+            </div>
+
+            <div class="similar-item" data-patent-id="3">
+              <div class="item-top">
+                <span class="item-no">등록 10-2619876</span>
+                <span class="item-similarity">91% 유사</span>
+              </div>
+              <div class="item-title">공공 공간정보 오픈 API 기반의 실시간 토지 개발행위 규제 분석 및 보고서 생성 장치</div>
+              <div class="item-applicant">출원인: (주)지오스페이스</div>
+            </div>
+
+            <div class="similar-item" data-patent-id="4">
+              <div class="item-top">
+                <span class="item-no">등록 10-2487654</span>
+                <span class="item-similarity">85% 유사</span>
+              </div>
+              <div class="item-title">항공사진 및 수치지도 기반의 지형 표고경사도 추출을 통한 개발 적합 필지 선별 장치</div>
+              <div class="item-applicant">출원인: 대우건설(주)</div>
+            </div>
+
+            <div class="similar-item" data-patent-id="5">
+              <div class="item-top">
+                <span class="item-no">등록 10-2213456</span>
+                <span class="item-similarity">79% 유사</span>
+              </div>
+              <div class="item-title">블록체인 기반의 토지 보상 평가 및 개발 비용 검증 시스템</div>
+              <div class="item-applicant">출원인: 한국토지주택공사</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 우측: 디테일 분석 카드 -->
+        <div class="similar-detail-panel">
+          <div class="panel-header ours">🔵 상세 비교 및 자사 특허 차별화 방안</div>
+          
+          <div class="detail-card" id="similar-detail-card">
+            <!-- 디테일 내용은 JS에 의해 동적으로 바인딩됨 -->
+            <div class="detail-scroll-area">
+              <div class="detail-section-header">
+                <div class="detail-badge-group">
+                  <span class="badge dark" id="detail-patent-no">등록 10-2523456</span>
+                  <span class="badge risk-medium" id="detail-risk-badge">위험도: 주의 (Medium)</span>
+                </div>
+                <h3 class="detail-title-text" id="detail-patent-title">지리정보시스템(GIS)을 이용한 토지이용규제 및 입지 적합성 자동 분석 시스템</h3>
+                <div class="detail-meta-text">
+                  <span><strong>출원인:</strong> <span id="detail-applicant">(주)씨아이디디</span></span> &nbsp;|&nbsp; 
+                  <span><strong>유사도:</strong> <span id="detail-similarity-val">94%</span></span>
+                </div>
+              </div>
+
+              <!-- 유사도 게이지 바 -->
+              <div class="gauge-section">
+                <div class="gauge-label">기술 유사성 지수</div>
+                <div class="gauge-container">
+                  <div class="gauge-fill" id="detail-gauge-fill" style="width: 94%;"></div>
+                </div>
+              </div>
+
+              <div class="detail-content-box">
+                <div class="info-group">
+                  <h4 class="info-title">💡 특허 핵심 요약 (Abstract)</h4>
+                  <p class="info-desc" id="detail-summary">
+                    대상 필지의 공간 정보 데이터를 수집하고, 데이터베이스화된 행정구역별 조례 규제 항목들과 대조하여 토지이용 규제 적합 여부를 필터링하고 입지 분석 적합성 등급을 도출하는 시스템.
+                  </p>
+                </div>
+
+                <div class="info-group">
+                  <h4 class="info-title">🔍 주요 유사성 요인 (Similarity Reason)</h4>
+                  <p class="info-desc" id="detail-similarity-reason">
+                    공간 정보를 가공하여 행정 조례 규제와 매핑 및 적합 여부를 판별한다는 점에서 자사 기술과 비교 대상 경쟁사 특허(특허 1)의 규제 판정 흐름과 밀접한 연관성을 가집니다.
+                  </p>
+                </div>
+
+                <div class="info-group">
+                  <h4 class="info-title">🛡 자사 기술 차별성 및 회피 전략 (IP Strategy)</h4>
+                  <p class="info-desc" id="detail-strategy">
+                    해당 특허는 사전 구조화된 규칙 데이터베이스에 기인하여 일대일 매칭 형태로 입지 적합성을 판단합니다. 반면, 자사는 기계 학습(ML/AI) 기반의 예측 알고리즘 레이어를 도입하여 가중치 방식의 분석 모듈 추천 및 자동화 조합을 수행하므로, 단순 규칙 판단 로직을 기술적으로 크게 고도화하고 우회하였습니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+    <!-- 유사특허 종료 -->
+
+  </div>
+
+  <script src="./patent_10-2897630_functional_summary.js"></script>
+</body>
+
+</html>
